@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "name": "Rohan Mehta",
+    "position": "Founder & CEO",
+    "company": "Pulse Beverages",
+    "photo": "/testimonials/rohan.jpg",
+    "review": "Working with this team transformed how our brand communicates on screen. The launch campaign exceeded every metric we set. The attention to pacing and visual detail is something I've never experienced with any other editor."
+  },
+  {
+    "id": "2",
+    "name": "Priya Sharma",
+    "position": "Head of Content",
+    "company": "MindShift Technologies",
+    "photo": "/testimonials/priya.jpg",
+    "review": "We needed someone who could understand corporate storytelling without making it feel stiff. The final series felt human, polished, and exactly on-brand. Our employees actually watched the whole thing — which never happens."
+  },
+  {
+    "id": "3",
+    "name": "Aryan Kapoor",
+    "position": "Content Creator",
+    "company": "2.1M Subscribers",
+    "photo": "/testimonials/aryan.jpg",
+    "review": "My channel's growth went parabolic after we started working together. The editing style became part of my brand identity. I don't think of editing as a service anymore — it's a creative partnership."
+  },
+  {
+    "id": "4",
+    "name": "Nisha Gupta",
+    "position": "Creative Director",
+    "company": "Luxe India",
+    "photo": "/testimonials/nisha.jpg",
+    "review": "We are extraordinarily difficult to please. The documentary captured the soul of our brand in a way we genuinely did not expect. It has been shown at every major brand event since."
+  }
+]

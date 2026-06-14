@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1",
+    "title": "Pulse — Brand Campaign",
+    "category": "Brand Commercial",
+    "client": "Pulse Energy Drinks",
+    "description": "A cinematic product launch campaign that drove 4.2M views in the first week, blending high-speed footage with precise color grading.",
+    "thumbnail": "/projects/pulse.jpg",
+    "tags": ["Color Grading", "Motion Graphics", "4K"],
+    "featured": true,
+    "link": "#"
+  },
+  {
+    "id": "2",
+    "title": "Aryan Kapoor — YouTube Channel",
+    "category": "YouTube Editing",
+    "client": "Aryan Kapoor",
+    "description": "Long-form storytelling edits that helped grow a lifestyle channel from 50K to 800K subscribers in under 18 months.",
+    "thumbnail": "/projects/aryan.jpg",
+    "tags": ["Storytelling", "Pacing", "Thumbnail Design"],
+    "featured": true,
+    "link": "#"
+  },
+  {
+    "id": "3",
+    "title": "Luxe — Fashion Documentary",
+    "category": "Documentary",
+    "client": "Luxe India",
+    "description": "A 12-minute brand documentary for a luxury fashion house, shown at retail pop-ups across Mumbai and Delhi.",
+    "thumbnail": "/projects/luxe.jpg",
+    "tags": ["Documentary", "Narrative", "Color"],
+    "featured": true,
+    "link": "#"
+  },
+  {
+    "id": "4",
+    "title": "MindShift — Corporate Series",
+    "category": "Corporate Video",
+    "client": "MindShift Technologies",
+    "description": "A 6-part internal series communicating culture and vision to a 3,000-person distributed team.",
+    "thumbnail": "/projects/mindshift.jpg",
+    "tags": ["Corporate", "Series", "Motion Graphics"],
+    "featured": false,
+    "link": "#"
+  },
+  {
+    "id": "5",
+    "title": "Zara India — Reels Campaign",
+    "category": "Reels & Shorts",
+    "client": "Zara India",
+    "description": "60 vertical-format reels edited for an influencer campaign, achieving 14M impressions across Instagram.",
+    "thumbnail": "/projects/zara.jpg",
+    "tags": ["Vertical", "Fast Cut", "Trend-Led"],
+    "featured": false,
+    "link": "#"
+  },
+  {
+    "id": "6",
+    "title": "The Founder's Podcast",
+    "category": "Podcast Editing",
+    "client": "The Founder's Network",
+    "description": "Full editing and audio mastering for a top-50 Indian business podcast, including custom intro motion graphics.",
+    "thumbnail": "/projects/podcast.jpg",
+    "tags": ["Podcast", "Audio", "Motion"],
+    "featured": false,
+    "link": "#"
+  }
+]
